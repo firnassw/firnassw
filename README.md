@@ -1,173 +1,141 @@
-
 <!-- ===================== HEADER ===================== -->
+
+<a href="https://wahid-firnas.my.id">
+  <img src="assets/banner.svg" alt="Wahid Firnas — UI/UX & Web Development, Yogyakarta, Indonesia. Designing human experiences in code." width="100%">
+</a>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B57D0,100:8B5CF6&height=220&section=header&text=Wahid%20Firnas&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Information%20Systems%20Student%20%7C%20Builder%20%7C%20Explorer&descAlignY=58&descSize=18" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=4000&pause=1800&color=6EC4F7&center=true&vCenter=true&width=700&lines=Information+Systems+Student;Exploring+UI%2FUX+%26+Web+Development;Learning+Business+%26+System+Analysis;Building+Digital+Products;Still+Learning.+Still+Building.">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=4000&pause=1800&color=1F72A5&center=true&vCenter=true&width=700&lines=Information+Systems+Student;Exploring+UI%2FUX+%26+Web+Development;Learning+Business+%26+System+Analysis;Building+Digital+Products;Still+Learning.+Still+Building." alt="Information Systems Student · Exploring UI/UX & Web Development · Learning Business & System Analysis · Building Digital Products · Still Learning. Still Building.">
+</picture>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=5000&pause=2000&color=0B57D0&center=true&vCenter=true&width=700&lines=Information+Systems+Student;Exploring+UI%2FUX+%26+Web+Development;Learning+Business+%26+System+Analysis;Building+Digital+Products;Still+Learning.+Still+Building." alt="Typing SVG"/>
-
-<br/>
-
-<a href="https://wahid-firnas.my.id">
-<img src="https://img.shields.io/badge/Portfolio-Visit-0B57D0?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/wahid-firnas/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<a href="https://wahid-firnas.my.id"><img src="https://img.shields.io/badge/Portfolio-Visit-1F72A5?style=for-the-badge&labelColor=0F1D2E&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/wahid-firnas/"><img src="https://img.shields.io/badge/LinkedIn-Connect-A622BF?style=for-the-badge&labelColor=0F1D2E&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 
 </div>
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B57D0,100:8B5CF6&height=2" width="100%"/>
-
-<br/>
+<br>
 
 <!-- ===================== ABOUT ===================== -->
 
-<h2>
-<img src="https://api.iconify.design/lucide/user.svg?color=%230B57D0" width="28" height="28" valign="middle"/>
-&nbsp;About Me
-</h2>
+<sub><samp>// ABOUT ME</samp></sub>
 
-Hi! I'm **Wahid**, an **Information Systems student** interested in the intersection of **technology, design, and business**.
+## Hi, I’m Wahid.
 
-I enjoy turning ideas into useful digital solutions — from designing interfaces and building web applications to analyzing systems and exploring how technology can solve real-world problems.
+An **Information Systems student** interested in the intersection of **technology, design, and business**.
 
-I'm currently exploring **UI/UX Design, Front-End Development, System & Business Analysis, AI & Digital Products,** and **Product Thinking**. I'm focused on learning through real projects, experimenting with ideas, and improving one step at a time.
+I enjoy turning ideas into useful digital solutions: designing interfaces, building web applications, analyzing systems, and exploring how technology can solve real-world problems.
+
+Right now I’m exploring **UI/UX Design**, **Front-End Development**, **System & Business Analysis**, **AI & Digital Products**, and **Product Thinking**, learning through real projects and improving *step by step*.
 
 > **Still learning. Still building. Still figuring things out.**
 
-<br/>
+<br>
+
+<!-- ===================== PROJECTS ===================== -->
+
+<sub><samp>// SELECTED HIGHLIGHTS</samp></sub>
+
+## Featured projects.
+
+| Project | What it is | Built with |
+|---|---|---|
+| **[Sigap](https://sigap-gempa.vercel.app/)** <br><sub><samp>2026</samp></sub> | Real-time BMKG earthquake monitoring with a seismic impact simulator and a context-aware AI assistant that degrades gracefully. | <sub>Next.js · React · PostgreSQL · Leaflet · Three.js</sub> |
+| **[Stayo](https://stayo-zeta.vercel.app/)** <br><sub><samp>2026</samp></sub> | Direct booking and operations system for a 7-room guesthouse, replacing WhatsApp and spreadsheet workflows with live availability and Midtrans payments. | <sub>Next.js · TypeScript · Turso · Midtrans · Cloudinary</sub> |
+| **SCC** <br><sub><samp>2026</samp></sub> | Mobile-first academic dashboard that puts schedules, deadlines, course materials, and LMS attendance in one conflict-free place. | <sub>React · TypeScript · Supabase · PostgreSQL</sub> |
+| **[Lintasa](https://lintasa-preview.netlify.app/)** <br><sub><samp>2026</samp></sub> | Interactive showcase for a healthcare app built around upfront price transparency: compare clinic costs side by side. | <sub>Vite · JavaScript · GSAP · Lenis</sub> |
+| **[Asisten Praktikum](https://asisten-praktikum-jarkom.vercel.app/)** <br><sub><samp>2026</samp></sub> | Step-by-step IPv4 subnetting, FLSM/VLSM, and Cisco DHCP solver for networking lab students. Pure bitwise math, no AI guesswork. | <sub>React · FastAPI · Python · Tailwind CSS</sub> |
+
+<samp>[View all projects →](https://wahid-firnas.my.id/work)</samp>
+
+<br>
 
 <!-- ===================== TECH STACK ===================== -->
 
-<h2>
-<img src="https://api.iconify.design/lucide/layers.svg?color=%230B57D0" width="28" height="28" valign="middle"/>
-&nbsp;Creative & Tech Stack
-</h2>
+<sub><samp>// TOOLBOX</samp></sub>
 
-<div align="center">
+## What I build with.
 
-<!-- Web Development & Database -->
+<samp>WEB DEVELOPMENT &amp; DATABASE</samp><br>
+![HTML5](https://img.shields.io/badge/HTML5-E9F1F7?style=flat-square)
+![CSS3](https://img.shields.io/badge/CSS3-1F72A5?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-E9F1F7?style=flat-square)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-A622BF?style=flat-square)
+![PHP](https://img.shields.io/badge/PHP-E9F1F7?style=flat-square)
+![Laravel](https://img.shields.io/badge/Laravel-515D1C?style=flat-square)
+![MySQL](https://img.shields.io/badge/MySQL-E9F1F7?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-1F72A5?style=flat-square)
 
-<p>
-<a href="https://skillicons.dev">
-<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,php,laravel,mysql" alt="Web Development"/>
-</a>
-</p>
+<samp>TOOLS, VERSION CONTROL &amp; UI/UX</samp><br>
+![Figma](https://img.shields.io/badge/Figma-A622BF?style=flat-square)
+![Git](https://img.shields.io/badge/Git-E9F1F7?style=flat-square)
+![GitHub](https://img.shields.io/badge/GitHub-515D1C?style=flat-square)
+![VS Code](https://img.shields.io/badge/VS%20Code-E9F1F7?style=flat-square)
+![Postman](https://img.shields.io/badge/Postman-1F72A5?style=flat-square)
 
-<!-- Tools, Version Control & UI/UX -->
+<samp>DATA, AUTOMATION &amp; API</samp><br>
+![REST API](https://img.shields.io/badge/REST%20API-E9F1F7?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power%20BI-515D1C?style=flat-square)
+![Power Automate](https://img.shields.io/badge/Power%20Automate-E9F1F7?style=flat-square)
+![Power Apps](https://img.shields.io/badge/Power%20Apps-A622BF?style=flat-square)
+![Microsoft Excel](https://img.shields.io/badge/Microsoft%20Excel-E9F1F7?style=flat-square)
 
-<p>
-<a href="https://skillicons.dev">
-<img src="https://skillicons.dev/icons?i=figma,git,github,vscode,postman" alt="Tools & Design"/>
-</a>
-</p>
-
-<!-- Data Analytics, Automation & API -->
-
-<p>
-<img src="https://api.iconify.design/carbon/api.svg?color=%230B57D0" width="44" height="44" alt="REST API"/>
-&nbsp;&nbsp;&nbsp;
-<img src="https://api.iconify.design/carbon/sql.svg?color=%23F24E1E" width="44" height="44" alt="SQL"/>
-&nbsp;&nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons/powerbi.svg?color=%23F2C811" width="44" height="44" alt="Power BI"/>
-&nbsp;&nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons/powerautomate.svg?color=%230066FF" width="44" height="44" alt="Power Automate"/>
-&nbsp;&nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons/powerapps.svg?color=%23742774" width="44" height="44" alt="Power Apps"/>
-&nbsp;&nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons/microsoftexcel.svg?color=%23217346" width="44" height="44" alt="Microsoft Excel"/>
-</p>
-
-</div>
-
-<br/>
+<br>
 
 <!-- ===================== GITHUB ACTIVITY ===================== -->
 
-<h2>
-<img src="https://api.iconify.design/lucide/activity.svg?color=%230B57D0" width="28" height="28" valign="middle"/>
-&nbsp;GitHub Activity
-</h2>
+<sub><samp>// COMMITS, LANGUAGES, STREAKS</samp></sub>
+
+## GitHub activity.
 
 <div align="center">
 
-<p align="center">
-
 <a href="https://github.com/firnassw">
-<img height="110" src="https://github-readme-stats.shion.dev/api?username=firnassw&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&title_color=0B57D0&text_color=4B5563&icon_color=8B5CF6" alt="Wahid's GitHub Stats"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=firnassw&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&title_color=6EC4F7&text_color=9FB5CC&icon_color=F094FF">
+  <img height="150" src="https://github-readme-stats.shion.dev/api?username=firnassw&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&title_color=1F72A5&text_color=4A5D73&icon_color=A622BF" alt="Wahid's GitHub stats">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=firnassw&theme=transparent&hide_border=true&layout=compact&title_color=6EC4F7&text_color=9FB5CC">
+  <img height="150" src="https://github-readme-stats.shion.dev/api/top-langs/?username=firnassw&theme=transparent&hide_border=true&layout=compact&title_color=1F72A5&text_color=4A5D73" alt="Wahid's top languages">
+</picture>
 </a>
 
 <a href="https://github.com/firnassw">
-<img height="110" src="https://github-readme-stats.shion.dev/api/top-langs/?username=firnassw&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&layout=compact&title_color=0B57D0&text_color=4B5563&icon_color=8B5CF6" alt="Wahid's Top Languages"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=firnassw&theme=transparent&hide_border=true&ring=6EC4F7&fire=F094FF&currStreakNum=F6F9FC&currStreakLabel=6EC4F7&sideNums=F6F9FC&sideLabels=9FB5CC&dates=738BA3&stroke=13263B">
+  <img height="150" src="https://streak-stats.demolab.com/?user=firnassw&theme=transparent&hide_border=true&ring=1F72A5&fire=A622BF&currStreakNum=0F1D2E&currStreakLabel=1F72A5&sideNums=0F1D2E&sideLabels=4A5D73&dates=76899E&stroke=E9F1F7" alt="Wahid's GitHub streak">
+</picture>
 </a>
 
-<a href="https://github.com/firnassw">
-<img height="110" src="https://streak-stats.demolab.com/?user=firnassw&theme=transparent&hide_border=true&ring=0B57D0&fire=8B5CF6&currStreakLabel=0B57D0&sideLabels=4B5563&dates=6B7280" alt="Wahid's GitHub Streak"/>
-</a>
+<br><br>
 
-</p>
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/firnassw/firnassw/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" width="100%"/>
+<img src="https://raw.githubusercontent.com/firnassw/firnassw/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake" width="100%">
 
 </div>
 
-<br/>
+<br>
 
-<!-- ===================== FIND ME ===================== -->
+<!-- ===================== CONNECT ===================== -->
 
-<h2>
-<img src="https://api.iconify.design/lucide/send.svg?color=%230B57D0" width="28" height="28" valign="middle"/>
-&nbsp;Let's Connect
-</h2>
+<sub><samp>// LET’S TALK ✦ LET’S TALK ✦ LET’S TALK ✦</samp></sub>
 
-<div align="center">
+## Say hello.
 
-<a href="mailto:firnaswahid@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-0B57D0?style=for-the-badge&logo=gmail&logoColor=white"/>
+<a href="mailto:firnaswahid@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-1F72A5?style=for-the-badge&labelColor=0F1D2E&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://wahid-firnas.my.id"><img src="https://img.shields.io/badge/Portfolio-Visit-515D1C?style=for-the-badge&labelColor=0F1D2E&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/wahid-firnas/"><img src="https://img.shields.io/badge/LinkedIn-Connect-A622BF?style=for-the-badge&labelColor=0F1D2E&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://github.com/firnassw"><img src="https://img.shields.io/badge/GitHub-Profile-0F1D2E?style=for-the-badge&labelColor=0F1D2E&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://www.instagram.com/firnassw/"><img src="https://img.shields.io/badge/Instagram-Follow-1F72A5?style=for-the-badge&labelColor=0F1D2E&logo=instagram&logoColor=white" alt="Instagram"></a>
+
+<samp>LOCATION</samp> &nbsp; Yogyakarta, Indonesia &nbsp;·&nbsp; ![Profile views](https://komarev.com/ghpvc/?username=firnassw&style=flat-square&color=1F72A5&label=Profile+views)
+
+<br>
+
+<p align="center"><i>Learning, building, and figuring things out one project at a time.</i></p>
+
+<a href="https://wahid-firnas.my.id/contact">
+  <img src="assets/footer.svg" alt="Let's talk. Start a project." width="100%">
 </a>
-
-<a href="https://github.com/firnassw">
-<img src="https://img.shields.io/badge/GitHub-Profile-171923?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/wahid-firnas/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://www.instagram.com/firnassw/">
-<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=firnassw&style=flat-square&color=0B57D0&label=Profile+Views" alt="Profile Views"/>
-
-<br/><br/>
-
-<i>Learning, building, and figuring things out one project at a time.</i>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,100:0B57D0&height=120&section=footer" width="100%"/>
-
-</div>
-
-<!-- PROJECTS:START -->
-- 🚀 [Stayo](https://github.com/firnassw/Stayo) — Sistem informasi pemesanan kamar & operasional penginapan Stayo Yogyakarta (4 peran) dengan transaksi anti-bentrok, Midtrans Snap, verifikasi OTP email, Turso libSQL, dan Cloudinary.
-- 🚀 [Lintasa](https://github.com/firnassw/Lintasa) — Website pengenalan aplikasi mobile LINTASA: bandingkan biaya tiga faskes sebelum berangkat, pantau status booking jujur, dan kelola arsip lab pribadi.
-- 🚀 [FuzzySpot](https://github.com/firnassw/FuzzySpot) — Aplikasi Fuzzy Inference untuk Pemilihan Tempat Nongkrong. Mengimplementasikan dan membandingkan 3 metode (Tsukamoto, Sugeno, Mamdani) berbasis Python & Streamlit dengan antarmuka interaktif dan transparan
-- 🚀 [Asisten-Praktikum-Jarkom](https://github.com/firnassw/Asisten-Praktikum-Jarkom) — Personal project
-- 🚀 [Student-Command-Center](https://github.com/firnassw/Student-Command-Center) — Aplikasi manajemen akademik berbasis PWA yang mengintegrasikan jadwal, presensi, tugas, deadline, catatan, work plan, dan proyek mahasiswa.
-- 🚀 [Portofolio](https://github.com/firnassw/Portofolio) — Website portofolio personal yang modern, interaktif, dan responsif. Dibangun menggunakan Next.js, React, Tailwind CSS, dan Framer Motion. Menampilkan proyek, keahlian, dan pengalaman profesional dengan UI/UX dan animasi yang mulus serta optimasi SEO
-<!-- PROJECTS:END -->
-```
