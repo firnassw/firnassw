@@ -20,75 +20,34 @@
 
 <!-- ===================== ABOUT ===================== -->
 
-<sub><samp>// ABOUT ME</samp></sub>
-
-## Hi, I’m Wahid.
-
-An **Information Systems student** interested in the intersection of **technology, design, and business**.
-
-I enjoy turning ideas into useful digital solutions: designing interfaces, building web applications, analyzing systems, and exploring how technology can solve real-world problems.
-
-Right now I’m exploring **UI/UX Design**, **Front-End Development**, **System & Business Analysis**, **AI & Digital Products**, and **Product Thinking**, learning through real projects and improving *step by step*.
-
-> **Still learning. Still building. Still figuring things out.**
+<p><img src="assets/about.svg" alt="About me. Hi, I’m Wahid. An Information Systems student interested in the intersection of technology, design, and business. I enjoy turning ideas into useful digital solutions: designing interfaces, building web applications, analyzing systems, and exploring how technology can solve real-world problems. Currently exploring UI/UX Design, Front-End Development, System & Business Analysis, AI & Digital Products, and Product Thinking. Still learning. Still building. Still figuring things out." width="100%"></p>
 
 <br>
 
 <!-- ===================== PROJECTS ===================== -->
 
-<sub><samp>// SELECTED HIGHLIGHTS</samp></sub>
+<p><img src="assets/header-projects.svg" alt="Selected highlights. Featured projects." width="100%"></p>
 
-## Featured projects.
-
-| Project | What it is | Built with |
-|---|---|---|
-| **[Sigap](https://sigap-gempa.vercel.app/)** <br><sub><samp>2026</samp></sub> | Real-time BMKG earthquake monitoring with a seismic impact simulator and a context-aware AI assistant that degrades gracefully. | <sub>Next.js · React · PostgreSQL · Leaflet · Three.js</sub> |
-| **[Stayo](https://stayo-zeta.vercel.app/)** <br><sub><samp>2026</samp></sub> | Direct booking and operations system for a 7-room guesthouse, replacing WhatsApp and spreadsheet workflows with live availability and Midtrans payments. | <sub>Next.js · TypeScript · Turso · Midtrans · Cloudinary</sub> |
-| **SCC** <br><sub><samp>2026</samp></sub> | Mobile-first academic dashboard that puts schedules, deadlines, course materials, and LMS attendance in one conflict-free place. | <sub>React · TypeScript · Supabase · PostgreSQL</sub> |
-| **[Lintasa](https://lintasa-preview.netlify.app/)** <br><sub><samp>2026</samp></sub> | Interactive showcase for a healthcare app built around upfront price transparency: compare clinic costs side by side. | <sub>Vite · JavaScript · GSAP · Lenis</sub> |
-| **[Asisten Praktikum](https://asisten-praktikum-jarkom.vercel.app/)** <br><sub><samp>2026</samp></sub> | Step-by-step IPv4 subnetting, FLSM/VLSM, and Cisco DHCP solver for networking lab students. Pure bitwise math, no AI guesswork. | <sub>React · FastAPI · Python · Tailwind CSS</sub> |
-
-<samp>[View all projects →](https://wahid-firnas.my.id/work)</samp>
+<p align="center">
+<a href="https://wahid-firnas.my.id/project/sigap"><img src="assets/project-sigap.svg" alt="Sigap: real-time BMKG earthquake monitoring with a seismic impact simulator and an AI assistant. Next.js, React, PostgreSQL, Three.js." width="49%"></a>
+<a href="https://wahid-firnas.my.id/project/stayo"><img src="assets/project-stayo.svg" alt="Stayo: booking and operations system for a 7-room guesthouse with Midtrans payments. Next.js, TypeScript, Turso, Midtrans." width="49%"></a>
+<a href="https://wahid-firnas.my.id/project/scc"><img src="assets/project-scc.svg" alt="SCC: mobile-first academic dashboard for schedules, deadlines, materials, and attendance. React, TypeScript, Supabase." width="49%"></a>
+<a href="https://wahid-firnas.my.id/project/lintasa"><img src="assets/project-lintasa.svg" alt="Lintasa: interactive showcase for a price-transparent healthcare app. Vite, JavaScript, GSAP, Lenis." width="49%"></a>
+<a href="https://wahid-firnas.my.id/project/asisten-praktikum"><img src="assets/project-asisten-praktikum.svg" alt="Asisten Praktikum: step-by-step IPv4 subnetting and Cisco DHCP solver for networking lab students. React, FastAPI, Python." width="49%"></a>
+<a href="https://wahid-firnas.my.id/work"><img src="assets/project-all.svg" alt="All projects: view the full catalog on wahid-firnas.my.id/work." width="49%"></a>
+</p>
 
 <br>
 
 <!-- ===================== TECH STACK ===================== -->
 
-<sub><samp>// TOOLBOX</samp></sub>
-
-## What I build with.
-
-<samp>WEB DEVELOPMENT &amp; DATABASE</samp><br>
-![HTML5](https://img.shields.io/badge/HTML5-E9F1F7?style=flat-square)
-![CSS3](https://img.shields.io/badge/CSS3-1F72A5?style=flat-square)
-![JavaScript](https://img.shields.io/badge/JavaScript-E9F1F7?style=flat-square)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-A622BF?style=flat-square)
-![PHP](https://img.shields.io/badge/PHP-E9F1F7?style=flat-square)
-![Laravel](https://img.shields.io/badge/Laravel-515D1C?style=flat-square)
-![MySQL](https://img.shields.io/badge/MySQL-E9F1F7?style=flat-square)
-![SQL](https://img.shields.io/badge/SQL-1F72A5?style=flat-square)
-
-<samp>TOOLS, VERSION CONTROL &amp; UI/UX</samp><br>
-![Figma](https://img.shields.io/badge/Figma-A622BF?style=flat-square)
-![Git](https://img.shields.io/badge/Git-E9F1F7?style=flat-square)
-![GitHub](https://img.shields.io/badge/GitHub-515D1C?style=flat-square)
-![VS Code](https://img.shields.io/badge/VS%20Code-E9F1F7?style=flat-square)
-![Postman](https://img.shields.io/badge/Postman-1F72A5?style=flat-square)
-
-<samp>DATA, AUTOMATION &amp; API</samp><br>
-![REST API](https://img.shields.io/badge/REST%20API-E9F1F7?style=flat-square)
-![Power BI](https://img.shields.io/badge/Power%20BI-515D1C?style=flat-square)
-![Power Automate](https://img.shields.io/badge/Power%20Automate-E9F1F7?style=flat-square)
-![Power Apps](https://img.shields.io/badge/Power%20Apps-A622BF?style=flat-square)
-![Microsoft Excel](https://img.shields.io/badge/Microsoft%20Excel-E9F1F7?style=flat-square)
+<p><img src="assets/toolbox.svg" alt="What I build with. Web development and database: HTML5, CSS3, JavaScript, Bootstrap, PHP, Laravel, MySQL, SQL. Tools, version control and UI/UX: Figma, Git, GitHub, VS Code, Postman. Data, automation and API: REST API, Power BI, Power Automate, Power Apps, Microsoft Excel." width="100%"></p>
 
 <br>
 
 <!-- ===================== GITHUB ACTIVITY ===================== -->
 
-<sub><samp>// COMMITS, LANGUAGES, STREAKS</samp></sub>
-
-## GitHub activity.
+<p><img src="assets/header-activity.svg" alt="Commits, languages, streaks. GitHub activity." width="100%"></p>
 
 <div align="center">
 
@@ -120,19 +79,17 @@ Right now I’m exploring **UI/UX Design**, **Front-End Development**, **System 
 
 <!-- ===================== CONNECT ===================== -->
 
-<sub><samp>// LET’S TALK ✦ LET’S TALK ✦ LET’S TALK ✦</samp></sub>
+<p><img src="assets/header-connect.svg" alt="Let’s talk. Say hello." width="100%"></p>
 
-## Say hello.
-
+<p align="center">
 <a href="mailto:firnaswahid@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-1F72A5?style=for-the-badge&labelColor=0F1D2E&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="https://wahid-firnas.my.id"><img src="https://img.shields.io/badge/Portfolio-Visit-515D1C?style=for-the-badge&labelColor=0F1D2E&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/wahid-firnas/"><img src="https://img.shields.io/badge/LinkedIn-Connect-A622BF?style=for-the-badge&labelColor=0F1D2E&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="https://github.com/firnassw"><img src="https://img.shields.io/badge/GitHub-Profile-0F1D2E?style=for-the-badge&labelColor=0F1D2E&logo=github&logoColor=white" alt="GitHub"></a>
 <a href="https://www.instagram.com/firnassw/"><img src="https://img.shields.io/badge/Instagram-Follow-1F72A5?style=for-the-badge&labelColor=0F1D2E&logo=instagram&logoColor=white" alt="Instagram"></a>
+</p>
 
-<samp>LOCATION</samp> &nbsp; Yogyakarta, Indonesia &nbsp;·&nbsp; ![Profile views](https://komarev.com/ghpvc/?username=firnassw&style=flat-square&color=1F72A5&label=Profile+views)
-
-<br>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=firnassw&style=flat-square&color=1F72A5&label=Profile+views" alt="Profile views"></p>
 
 <p align="center"><i>Learning, building, and figuring things out one project at a time.</i></p>
 
