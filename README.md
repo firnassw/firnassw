@@ -96,3 +96,13 @@
 <a href="https://wahid-firnas.my.id/contact">
   <img src="assets/footer.svg" alt="Let's talk. Start a project." width="100%">
 </a>
+
+
+<!-- PROJECTS:START -->
+- 🚀 [KostCare](https://github.com/firnassw/KostCare) — Platform digital inovatif untuk memantau kebiasaan sehat mahasiswa rantau (anak kost), dilengkapi dengan fitur pelaporan otomatis untuk orang tua.
+- 🚀 [ui-component-vault](https://github.com/firnassw/ui-component-vault) — A living catalog of production-ready React + TypeScript + Tailwind components — dissected from real designs, rebuilt as clean single files, with live previews, copyable code, AI prompts, and a public registry.json for AI.
+- 🚀 [wahid-firnas](https://github.com/firnassw/wahid-firnas) — Personal project
+- 🚀 [Portofolio](https://github.com/firnassw/Portofolio) — Website portofolio personal yang modern, interaktif, dan responsif. Dibangun menggunakan Next.js, React, Tailwind CSS, dan Framer Motion. Menampilkan proyek, keahlian, dan pengalaman profesional dengan UI/UX dan animasi yang mulus serta optimasi SEO
+- 🚀 [Lintasa](https://github.com/firnassw/Lintasa) — Website pengenalan aplikasi mobile LINTASA: bandingkan biaya tiga faskes sebelum berangkat, pantau status booking jujur, dan kelola arsip lab pribadi.
+- 🚀 [Stayo](https://github.com/firnassw/Stayo) — Sistem informasi pemesanan kamar & operasional penginapan Stayo Yogyakarta (4 peran) dengan transaksi anti-bentrok, Midtrans Snap, verifikasi OTP email, Turso libSQL, dan Cloudinary.
+<!-- PROJECTS:END -->
