@@ -7,12 +7,12 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=4000&pause=1800&color=6EC4F7&center=true&vCenter=true&width=700&lines=Information+Systems+Student;Exploring+UI%2FUX+%26+Web+Development;Learning+Business+%26+System+Analysis;Building+Digital+Products;Still+Learning.+Still+Building.">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=4000&pause=1800&color=1F72A5&center=true&vCenter=true&width=700&lines=Information+Systems+Student;Exploring+UI%2FUX+%26+Web+Development;Learning+Business+%26+System+Analysis;Building+Digital+Products;Still+Learning.+Still+Building." alt="Information Systems Student · Exploring UI/UX & Web Development · Learning Business & System Analysis · Building Digital Products · Still Learning. Still Building.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=4000&pause=1800&color=FF9EC4&center=true&vCenter=true&width=700&lines=Information+Systems+Student;Exploring+UI%2FUX+%26+Web+Development;Learning+Business+%26+System+Analysis;Building+Digital+Products;Still+Learning.+Still+Building.">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=4000&pause=1800&color=00684A&center=true&vCenter=true&width=700&lines=Information+Systems+Student;Exploring+UI%2FUX+%26+Web+Development;Learning+Business+%26+System+Analysis;Building+Digital+Products;Still+Learning.+Still+Building." alt="Information Systems Student · Exploring UI/UX & Web Development · Learning Business & System Analysis · Building Digital Products · Still Learning. Still Building.">
 </picture>
 
-<a href="https://wahid-firnas.my.id"><img src="https://img.shields.io/badge/Portfolio-Visit-1F72A5?style=for-the-badge&labelColor=0F1D2E&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-<a href="https://www.linkedin.com/in/wahid-firnas/"><img src="https://img.shields.io/badge/LinkedIn-Connect-A622BF?style=for-the-badge&labelColor=0F1D2E&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://wahid-firnas.my.id"><img src="https://img.shields.io/badge/Portfolio-Visit-00684A?style=for-the-badge&labelColor=1D2B25&logo=googlechrome&logoColor=FF9EC4" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/wahid-firnas/"><img src="https://img.shields.io/badge/LinkedIn-Connect-FF9EC4?style=for-the-badge&labelColor=1D2B25&logo=linkedin&logoColor=FAF5EC" alt="LinkedIn"></a>
 
 </div>
 
@@ -53,19 +53,19 @@
 
 <a href="https://github.com/firnassw">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=firnassw&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&title_color=6EC4F7&text_color=9FB5CC&icon_color=F094FF">
-  <img height="150" src="https://github-readme-stats.shion.dev/api?username=firnassw&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&title_color=1F72A5&text_color=4A5D73&icon_color=A622BF" alt="Wahid's GitHub stats">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=firnassw&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&title_color=34C797&text_color=B8C0B8&icon_color=FF9EC4">
+  <img height="150" src="https://github-readme-stats.shion.dev/api?username=firnassw&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&title_color=00684A&text_color=56635C&icon_color=8F7A55" alt="Wahid's GitHub stats">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=firnassw&theme=transparent&hide_border=true&layout=compact&title_color=6EC4F7&text_color=9FB5CC">
-  <img height="150" src="https://github-readme-stats.shion.dev/api/top-langs/?username=firnassw&theme=transparent&hide_border=true&layout=compact&title_color=1F72A5&text_color=4A5D73" alt="Wahid's top languages">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=firnassw&theme=transparent&hide_border=true&layout=compact&title_color=34C797&text_color=B8C0B8">
+  <img height="150" src="https://github-readme-stats.shion.dev/api/top-langs/?username=firnassw&theme=transparent&hide_border=true&layout=compact&title_color=00684A&text_color=56635C" alt="Wahid's top languages">
 </picture>
 </a>
 
 <a href="https://github.com/firnassw">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=firnassw&theme=transparent&hide_border=true&ring=6EC4F7&fire=F094FF&currStreakNum=F6F9FC&currStreakLabel=6EC4F7&sideNums=F6F9FC&sideLabels=9FB5CC&dates=738BA3&stroke=13263B">
-  <img height="150" src="https://streak-stats.demolab.com/?user=firnassw&theme=transparent&hide_border=true&ring=1F72A5&fire=A622BF&currStreakNum=0F1D2E&currStreakLabel=1F72A5&sideNums=0F1D2E&sideLabels=4A5D73&dates=76899E&stroke=E9F1F7" alt="Wahid's GitHub streak">
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=firnassw&theme=transparent&hide_border=true&ring=34C797&fire=FF9EC4&currStreakNum=FAF5EC&currStreakLabel=34C797&sideNums=FAF5EC&sideLabels=B8C0B8&dates=B59F79&stroke=1D2B25">
+  <img height="150" src="https://streak-stats.demolab.com/?user=firnassw&theme=transparent&hide_border=true&ring=00684A&fire=FF9EC4&currStreakNum=1D2B25&currStreakLabel=00684A&sideNums=1D2B25&sideLabels=56635C&dates=8F7A55&stroke=E8E0D1" alt="Wahid's GitHub streak">
 </picture>
 </a>
 
@@ -82,14 +82,14 @@
 <p><img src="assets/header-connect.svg" alt="Let’s talk. Say hello." width="100%"></p>
 
 <p align="center">
-<a href="mailto:firnaswahid@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-1F72A5?style=for-the-badge&labelColor=0F1D2E&logo=gmail&logoColor=white" alt="Email"></a>
-<a href="https://wahid-firnas.my.id"><img src="https://img.shields.io/badge/Portfolio-Visit-515D1C?style=for-the-badge&labelColor=0F1D2E&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-<a href="https://www.linkedin.com/in/wahid-firnas/"><img src="https://img.shields.io/badge/LinkedIn-Connect-A622BF?style=for-the-badge&labelColor=0F1D2E&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://github.com/firnassw"><img src="https://img.shields.io/badge/GitHub-Profile-0F1D2E?style=for-the-badge&labelColor=0F1D2E&logo=github&logoColor=white" alt="GitHub"></a>
-<a href="https://www.instagram.com/firnassw/"><img src="https://img.shields.io/badge/Instagram-Follow-1F72A5?style=for-the-badge&labelColor=0F1D2E&logo=instagram&logoColor=white" alt="Instagram"></a>
+<a href="mailto:firnaswahid@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-00684A?style=for-the-badge&labelColor=1D2B25&logo=gmail&logoColor=FAF5EC" alt="Email"></a>
+<a href="https://wahid-firnas.my.id"><img src="https://img.shields.io/badge/Portfolio-Visit-FF9EC4?style=for-the-badge&labelColor=1D2B25&logo=googlechrome&logoColor=FF9EC4" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/wahid-firnas/"><img src="https://img.shields.io/badge/LinkedIn-Connect-8F7A55?style=for-the-badge&labelColor=1D2B25&logo=linkedin&logoColor=FAF5EC" alt="LinkedIn"></a>
+<a href="https://github.com/firnassw"><img src="https://img.shields.io/badge/GitHub-Profile-1D2B25?style=for-the-badge&labelColor=1D2B25&logo=github&logoColor=FF9EC4" alt="GitHub"></a>
+<a href="https://www.instagram.com/firnassw/"><img src="https://img.shields.io/badge/Instagram-Follow-00684A?style=for-the-badge&labelColor=1D2B25&logo=instagram&logoColor=FF9EC4" alt="Instagram"></a>
 </p>
 
-<p align="center"><img src="https://komarev.com/ghpvc/?username=firnassw&style=flat-square&color=1F72A5&label=Profile+views" alt="Profile views"></p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=firnassw&style=flat-square&color=00684A&label=Profile+views" alt="Profile views"></p>
 
 <p align="center"><i>Learning, building, and figuring things out one project at a time.</i></p>
 
