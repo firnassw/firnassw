@@ -339,6 +339,94 @@ async function main() {
   const xStart = 99.5;
   const yStart = 420.0;
 
+  // Closed serpentine Pac-Man & Ghosts loop along heatmap cell centers
+  const DURATION = 20;
+  const PHASE = 2.2;
+  const maxCol = Math.max(2, weeks.length - 1);
+  const gridCenterX = (col) => Number((xStart + col * pitchX + cell / 2).toFixed(2));
+  const gridCenterY = (row) => Number((yStart + row * pitchY + cell / 2).toFixed(2));
+
+  const gridCorners = [
+    [0, 0, 0],
+    [maxCol, 0, 90],
+    [maxCol, 2, 180],
+    [2, 2, 90],
+    [2, 4, 0],
+    [maxCol, 4, 90],
+    [maxCol, 6, 180],
+    [0, 6, -90],
+  ];
+
+  const corners = gridCorners.map(([col, row, nextAngle]) => ({
+    col,
+    row,
+    x: gridCenterX(col),
+    y: gridCenterY(row),
+    nextAngle,
+  }));
+
+  const cumDist = [0];
+  for (let i = 0; i < corners.length; i += 1) {
+    const a = corners[i];
+    const b = corners[(i + 1) % corners.length];
+    cumDist.push(cumDist[i] + Math.hypot(b.x - a.x, b.y - a.y));
+  }
+  const pathLen = cumDist[corners.length];
+
+  function distanceAlongPath(col, row) {
+    for (let i = 0; i < corners.length; i += 1) {
+      const a = corners[i];
+      const b = corners[(i + 1) % corners.length];
+      if (a.row === b.row && row === a.row) {
+        const minC = Math.min(a.col, b.col);
+        const maxC = Math.max(a.col, b.col);
+        if (col >= minC && col <= maxC) {
+          return cumDist[i] + Math.abs(col - a.col) * pitchX;
+        }
+      } else if (a.col === b.col && col === a.col) {
+        const minR = Math.min(a.row, b.row);
+        const maxR = Math.max(a.row, b.row);
+        if (row >= minR && row <= maxR) {
+          return cumDist[i] + Math.abs(row - a.row) * pitchY;
+        }
+      }
+    }
+    return null;
+  }
+
+  let pacKeyframes = `@keyframes pac-move{`;
+  let ghostKeyframes = `@keyframes ghost-move{`;
+  for (let i = 0; i < corners.length; i += 1) {
+    const c = corners[i];
+    const pct = ((cumDist[i] / pathLen) * 100).toFixed(3);
+    const angle = c.nextAngle;
+    if (i === 0) {
+      pacKeyframes += `0%{transform:translate(${c.x}px,${c.y}px) rotate(${angle}deg)}`;
+      ghostKeyframes += `0%{transform:translate(${c.x}px,${c.y}px)}`;
+    } else {
+      const prevAngle = corners[i - 1].nextAngle;
+      const snapPct = (Number(pct) + 0.01).toFixed(3);
+      pacKeyframes += `${pct}%{transform:translate(${c.x}px,${c.y}px) rotate(${prevAngle}deg)}`;
+      pacKeyframes += `${snapPct}%{transform:translate(${c.x}px,${c.y}px) rotate(${angle}deg)}`;
+      ghostKeyframes += `${pct}%{transform:translate(${c.x}px,${c.y}px)}`;
+    }
+  }
+  const lastAngle = corners[corners.length - 1].nextAngle;
+  pacKeyframes += `99.99%{transform:translate(${corners[0].x}px,${corners[0].y}px) rotate(${lastAngle}deg)}100%{transform:translate(${corners[0].x}px,${corners[0].y}px) rotate(0deg)}}`;
+  ghostKeyframes += `100%{transform:translate(${corners[0].x}px,${corners[0].y}px)}}`;
+
+  function buildGhost(cls, color, delay) {
+    return (
+      `<g class="${cls}" style="animation-delay:${delay}s">` +
+      `<path d="M-7.5 8 L-7.5 -0.5 A7.5 7.5 0 0 1 7.5 -0.5 L7.5 8 L5 5.2 L2.5 8 L0 5.2 L-2.5 8 L-5 5.2 Z" fill="${color}"/>` +
+      `<circle cx="-2" cy="-2" r="2.2" fill="#faf5ec"/>` +
+      `<circle cx="3.5" cy="-2" r="2.2" fill="#faf5ec"/>` +
+      `<circle cx="-1.3" cy="-2" r="1.1" fill="#131d19"/>` +
+      `<circle cx="4.2" cy="-2" r="1.1" fill="#131d19"/>` +
+      `</g>`
+    );
+  }
+
   let monthLabelsSvg = "";
   let prevMonth = -1;
   let prevLabelCol = -10;
@@ -363,9 +451,16 @@ async function main() {
       const cx = (xStart + colIdx * pitchX).toFixed(1);
       const cy = (yStart + rowIdx * pitchY).toFixed(1);
       const style = LEVEL_COLORS[day.level] || LEVEL_COLORS[0];
+      const dist = distanceAlongPath(colIdx, rowIdx);
       let cls = "";
       let extraStyle = "";
-      if (day.level >= 3) {
+      if (dist !== null) {
+        const tHit = (dist / pathLen) * DURATION;
+        const rawDelay = (((tHit - PHASE) % DURATION) + DURATION) % DURATION;
+        const delay = (rawDelay === 0 ? -DURATION : rawDelay - DURATION).toFixed(2);
+        cls = ' class="c-eat"';
+        extraStyle = ` style="animation-delay:${delay}s"`;
+      } else if (day.level >= 3) {
         cls = day.level === 4 ? ' class="c-peak"' : ' class="c-hi"';
         const delay = (-((colIdx * 0.19 + rowIdx * 0.37) % 3.6)).toFixed(2);
         extraStyle = ` style="animation-delay:${delay}s"`;
@@ -373,40 +468,6 @@ async function main() {
       cellsSvg += `<rect${cls} x="${cx}" y="${cy}" width="${cell}" height="${cell}" rx="3.5" fill="${style.fill}" stroke="${style.stroke}" stroke-width="1"${extraStyle}/>`;
     });
   });
-
-  // Closed-loop serpentine pink snake aligned to heatmap cell centers
-  const maxCol = Math.max(2, weeks.length - 1);
-  const gridCenterX = (col) => Number((xStart + col * pitchX + cell / 2).toFixed(2));
-  const gridCenterY = (row) => Number((yStart + row * pitchY + cell / 2).toFixed(2));
-  const snakePts = [
-    [gridCenterX(0), gridCenterY(0)],
-    [gridCenterX(maxCol), gridCenterY(0)],
-    [gridCenterX(maxCol), gridCenterY(2)],
-    [gridCenterX(2), gridCenterY(2)],
-    [gridCenterX(2), gridCenterY(4)],
-    [gridCenterX(maxCol), gridCenterY(4)],
-    [gridCenterX(maxCol), gridCenterY(6)],
-    [gridCenterX(0), gridCenterY(6)],
-  ];
-  let snakeLen = 0;
-  for (let i = 0; i < snakePts.length; i += 1) {
-    const [x1, y1] = snakePts[i];
-    const [x2, y2] = snakePts[(i + 1) % snakePts.length];
-    snakeLen += Math.hypot(x2 - x1, y2 - y1);
-  }
-  snakeLen = Math.round(snakeLen * 100) / 100;
-  const snakeBodyLen = 84;
-  const snakeGapLen = (snakeLen - snakeBodyLen).toFixed(2);
-  const snakeHeadGap = (snakeLen - 1).toFixed(2);
-  const snakeHeadOffsetStart = -81;
-  const snakeHeadOffsetEnd = -(snakeLen + 81);
-  const snakeD =
-    `M${snakePts[0][0]} ${snakePts[0][1]} ` +
-    snakePts
-      .slice(1)
-      .map(([px, py]) => `L${px} ${py}`)
-      .join(" ") +
-    " Z";
 
   // Heatmap legend on right edge (aligned flush to x=1192, y=385)
   const legendStartX = 1080;
@@ -423,19 +484,23 @@ async function main() {
     `<style>` +
     `@font-face{font-family:"Bricolage Grotesque";font-weight:200 800;src:url(data:font/woff2;base64,${bricolageB64}) format("woff2")}` +
     `@font-face{font-family:"JetBrains Mono";font-weight:100 800;src:url(data:font/woff2;base64,${jbmonoB64}) format("woff2")}` +
-    `.snake-glow{stroke:#ff9ec4;stroke-width:16;stroke-linecap:round;stroke-linejoin:round;fill:none;opacity:.22;stroke-dasharray:${snakeBodyLen} ${snakeGapLen}}` +
-    `.snake-body{stroke:#ff9ec4;stroke-width:9;stroke-linecap:round;stroke-linejoin:round;fill:none;opacity:.92;stroke-dasharray:${snakeBodyLen} ${snakeGapLen}}` +
-    `.snake-head{stroke:#faf5ec;stroke-width:5;stroke-linecap:round;fill:none;stroke-dasharray:1 ${snakeHeadGap};stroke-dashoffset:${snakeHeadOffsetStart}}` +
+    `.pac-top,.pac-bot{transform-origin:0 0}` +
     `.live-ring{transform-box:fill-box;transform-origin:center}` +
     `@media (prefers-reduced-motion: no-preference){` +
-    `.snake-glow,.snake-body{animation:snake-move 18s linear infinite}` +
-    `.snake-head{animation:snake-head 18s linear infinite}` +
+    `.pacman-wrap{animation:pac-move ${DURATION}s linear -${PHASE.toFixed(2)}s infinite}` +
+    `.pac-top{animation:chomp-top .32s ease-in-out infinite}` +
+    `.pac-bot{animation:chomp-bot .32s ease-in-out infinite}` +
+    `.ghost{animation:ghost-move ${DURATION}s linear infinite}` +
+    `.c-eat{animation:cell-eat ${DURATION}s linear infinite}` +
     `.c-hi,.c-peak{animation:cell-breathe 3.6s ease-in-out infinite}` +
     `.live-ring{animation:live-pulse 2.6s ease-out infinite}` +
     `}` +
-    `@media (prefers-reduced-motion: reduce){.snake-layer,.live-ring{display:none}}` +
-    `@keyframes snake-move{from{stroke-dashoffset:0}to{stroke-dashoffset:-${snakeLen}}}` +
-    `@keyframes snake-head{from{stroke-dashoffset:${snakeHeadOffsetStart}}to{stroke-dashoffset:${snakeHeadOffsetEnd}}}` +
+    `@media (prefers-reduced-motion: reduce){.arcade-layer,.live-ring{display:none}}` +
+    `${pacKeyframes}` +
+    `${ghostKeyframes}` +
+    `@keyframes chomp-top{0%,100%{transform:rotate(-34deg)}50%{transform:rotate(-2deg)}}` +
+    `@keyframes chomp-bot{0%,100%{transform:rotate(34deg)}50%{transform:rotate(2deg)}}` +
+    `@keyframes cell-eat{0%{opacity:1}1.5%,52%{opacity:.14}62%,100%{opacity:1}}` +
     `@keyframes cell-breathe{0%,100%{opacity:1}50%{opacity:.68}}` +
     `@keyframes live-pulse{0%{transform:scale(1);opacity:.75}70%,100%{transform:scale(2.4);opacity:0}}` +
     `</style>` +
@@ -486,10 +551,14 @@ async function main() {
     `<text x="1192" y="385" font-family='"JetBrains Mono", ui-monospace, Menlo, monospace' font-size="11" fill="#7d8c83" text-anchor="end">More</text>` +
     `${monthLabelsSvg}` +
     `${cellsSvg}` +
-    `<g class="snake-layer" clip-path="url(#heatmap-clip)">` +
-    `<path class="snake-glow" d="${snakeD}"/>` +
-    `<path class="snake-body" d="${snakeD}"/>` +
-    `<path class="snake-head" d="${snakeD}"/>` +
+    `<g class="arcade-layer" clip-path="url(#heatmap-clip)">` +
+    `${buildGhost("ghost", "#34c797", "-1.52")}` +
+    `${buildGhost("ghost", "#ff9ec4", "-1.86")}` +
+    `<g class="pacman-wrap">` +
+    `<circle r="12" fill="#FFD43B" opacity="0.16"/>` +
+    `<g class="pac-bot"><path d="M0 0 L9.5 0 A9.5 9.5 0 1 1 -9.5 0 Z" fill="#FFD43B"/></g>` +
+    `<g class="pac-top"><path d="M0 0 L9.5 0 A9.5 9.5 0 1 0 -9.5 0 Z" fill="#FFD43B"/><circle cx="1.2" cy="-4.6" r="1.4" fill="#131d19"/></g>` +
+    `</g>` +
     `</g>` +
     `</g>` +
     `</svg>`;
