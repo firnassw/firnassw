@@ -10,10 +10,13 @@
   <img src="assets/about.svg" alt="About me — Wahid Firnas, Information Systems student in Yogyakarta exploring UI/UX Design, Web Development, and Business Analysis." width="100%">
 </p>
 
-<!-- ===================== TOOLBOX ===================== -->
+<!-- ===================== TECH STACK ===================== -->
 
-<p>
-  <img src="assets/toolbox.svg" alt="What I build with — Web development, UI/UX tools, and data/automation stack." width="100%">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,astro,tailwind,vite,html,css,figma,php,laravel,python,postgres,mysql,supabase,git,github,vscode,postman&perline=10&theme=dark">
+    <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,astro,tailwind,vite,html,css,figma,php,laravel,python,postgres,mysql,supabase,git,github,vscode,postman&perline=10&theme=light" alt="Tech Stack: TypeScript, JavaScript, React, Next.js, Astro, Tailwind CSS, Vite, HTML5, CSS3, Figma, PHP, Laravel, Python, PostgreSQL, MySQL, Supabase, Git, GitHub, VS Code, Postman">
+  </picture>
 </p>
 
 <!-- ===================== FOOTER ===================== -->
