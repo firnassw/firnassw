@@ -4,10 +4,12 @@
   <img src="assets/banner.svg" alt="Wahid Firnas — UI/UX & Web Development, Yogyakarta, Indonesia. Designing human experiences in code." width="100%">
 </a>
 
-<!-- ===================== ABOUT ===================== -->
+<!-- ===================== GITHUB ACTIVITY ===================== -->
 
 <p>
-  <img src="assets/about.svg" alt="About me — Wahid Firnas, Information Systems student in Yogyakarta exploring UI/UX Design, Web Development, and Business Analysis." width="100%">
+  <a href="https://github.com/firnassw">
+    <img src="assets/activity.svg" alt="GitHub activity — contributions, streaks, public repositories, top languages, and 52-week heatmap for @firnassw." width="100%">
+  </a>
 </p>
 
 <!-- ===================== TECH STACK ===================== -->
