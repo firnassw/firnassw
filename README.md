@@ -1,10 +1,10 @@
->
+
 
 <a href="https://wahid-firnas.my.id">
   <img src="assets/banner.svg" alt="Wahid Firnas — UI/UX & Web Development, Yogyakarta, Indonesia. Designing human experiences in code." width="100%">
 </a>
 
-<!-- ===================== GITHUB ACTIVITY ===================== -->
+
 
 <p>
   <a href="https://github.com/firnassw">
