@@ -1,8 +1,12 @@
 
 
 <a href="https://wahid-firnas.my.id">
-  <img src="assets/banner.svg" alt="Wahid Firnas — UI/UX & Web Development, Yogyakarta, Indonesia. Designing human experiences in code." width="100%">
+  <img src="assets/banner.svg" alt="Wahid Firnas — UI/UX & Web Development, Yogyakarta, Indonesia. Designing human experiences in code. Visit my portfolio at wahid-firnas.my.id." width="100%">
 </a>
+
+<p align="center">
+  <a href="https://wahid-firnas.my.id"><b>↗ Visit my portfolio: wahid-firnas.my.id</b></a>
+</p>
 
 
 
@@ -20,12 +24,13 @@
 
 <!-- ===================== FOOTER ===================== -->
 
-<a href="https://wahid-firnas.my.id/contact">
-  <img src="assets/footer.svg" alt="Let's talk. Start a project." width="100%">
+<a href="https://app-mu-flax-55.vercel.app/contact/">
+  <img src="assets/footer.svg" alt="Now: Web Developer at Agats, a creative and motion digital agency in Indonesia. Let's talk. Start a project with Agats." width="100%">
 </a>
 
 <p align="center">
   <a href="https://wahid-firnas.my.id">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://app-mu-flax-55.vercel.app">Agats</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/wahid-firnas/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="https://www.instagram.com/firnassw/">Instagram</a> &nbsp;·&nbsp;
   <a href="mailto:firnaswahid@gmail.com">Email</a>
