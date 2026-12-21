@@ -79,6 +79,7 @@ async function fetchViaGraphQL() {
         repositories(first: 100, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) {
           totalCount
           nodes {
+            isPrivate
             stargazerCount
             languages(first: 10, orderBy: { field: SIZE, direction: DESC }) {
               edges {
@@ -108,6 +109,10 @@ async function fetchViaGraphQL() {
   }
 
   const user = data.data.user;
+  // GraphQL totalCount disagrees with the profile's repo count; REST public_repos matches it.
+  const restUser = await fetchJson(`https://api.github.com/users/${USERNAME}`, {
+    headers: { Authorization: `Bearer ${TOKEN}` },
+  });
   const calendar = user.contributionsCollection.contributionCalendar;
   const days = [];
   for (const week of calendar.weeks) {
@@ -122,7 +127,8 @@ async function fetchViaGraphQL() {
 
   const langTotals = new Map();
   let totalStars = 0;
-  for (const repo of user.repositories.nodes) {
+  // The Actions token ignores privacy: PUBLIC, so filter here.
+  for (const repo of user.repositories.nodes.filter((r) => !r.isPrivate)) {
     totalStars += repo.stargazerCount || 0;
     for (const edge of repo.languages.edges) {
       const name = edge.node.name;
@@ -133,7 +139,7 @@ async function fetchViaGraphQL() {
   return {
     totalContributions: calendar.totalContributions,
     days,
-    publicRepos: user.repositories.totalCount,
+    publicRepos: restUser.public_repos ?? user.repositories.totalCount,
     totalStars,
     langTotals,
   };

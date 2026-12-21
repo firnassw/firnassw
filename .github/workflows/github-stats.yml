@@ -1,5 +1,0 @@
-- name: Generate GitHub Stats
-  uses: docker://anuraghazra/github-readme-stats:latest
-  env:
-    USERNAME: firnassw
-    GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
