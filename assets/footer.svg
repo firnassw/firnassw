@@ -6,39 +6,65 @@
     .sans { font-family: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif; }
     .mono { font-family: "JetBrains Mono", ui-monospace, Menlo, monospace; }
     .marquee { font-size: 112px; font-weight: 800; letter-spacing: -.04em; fill: #faf5ec; }
-    .star { fill: #ff9ec4; font-weight: 400; }
     .ribbon { stroke: #34c797; stroke-width: 2; fill: none; opacity: .45; }
-    .live-ring { transform-box: fill-box; transform-origin: center; }
+    .live-ring, .spin, .cta-ring { transform-box: fill-box; transform-origin: center; }
+    .orbit { transform-origin: 1150px 60px; }
     @media (prefers-reduced-motion: no-preference) {
       .track { animation: slide 18s linear infinite; }
       .live-ring { animation: live-pulse 2.6s ease-out infinite; }
+      .spin { animation: spin 6s linear infinite; }
+      .orbit { animation: spin 14s linear infinite; }
+      .cta-ring { animation: cta-pulse 3s ease-out infinite; }
     }
-    @media (prefers-reduced-motion: reduce) { .live-ring { display: none; } }
-    @keyframes slide { from { transform: translateX(0); } to { transform: translateX(-514.18px); } }
+    @media (prefers-reduced-motion: reduce) { .live-ring, .cta-ring { display: none; } }
+    @keyframes cta-pulse { 0% { transform: scale(1); opacity: .7; } 60%, 100% { transform: scale(1.22); opacity: 0; } }
+    @keyframes slide { from { transform: translateX(0); } to { transform: translateX(-517.22px); } }
+    @keyframes spin { to { transform: rotate(360deg); } }
     @keyframes live-pulse { 0% { transform: scale(1); opacity: .75; } 70%, 100% { transform: scale(2.4); opacity: 0; } }
   </style>
   <defs><clipPath id="card"><rect width="1280" height="360" rx="28"/></clipPath></defs>
 
   <g clip-path="url(#card)">
     <rect width="1280" height="360" fill="#131d19"/>
+
+    <!-- Agats spiral motif, top right, like the agats hero -->
+    <g transform="translate(990 -105)">
+      <path d="M170 165 A22 22 0 0 0 126 165 A44 44 0 0 0 214 165 A66 66 0 0 0 82 165 A88 88 0 0 0 258 165 A110 110 0 0 0 38 165" fill="none" stroke="#0f7a55" stroke-opacity=".38" stroke-width="22" stroke-linecap="round"/>
+    </g>
+    <g class="orbit"><circle cx="1150" cy="-64" r="6" fill="#ff9ec4" fill-opacity=".9"/></g>
+
     <path class="ribbon" d="M-40 344 C 300 360 520 236 720 226 C 920 216 1100 200 1320 184"/>
 
     <!-- header row, same pattern as the activity card -->
     <text class="mono" x="64" y="70" font-size="14" letter-spacing="0.06em" fill="#b8c0b8"><tspan fill="#ff9ec4">//</tspan> CURRENTLY</text>
-    <text class="sans" x="64" y="140" font-size="56" font-weight="800" letter-spacing="-0.04em" fill="#faf5ec">Web Developer at <tspan fill="#ff9ec4">Agats.</tspan></text>
+    <text class="sans" x="64" y="140" font-size="56" font-weight="800" letter-spacing="-0.04em" fill="#faf5ec">Web Developer at</text>
+    <g transform="translate(504.95 96.74) scale(0.42)" aria-label="agats">
+      <g fill="none" stroke="#faf5ec" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+      <svg x="0" y="8" width="150" height="142" viewBox="40 40 140 132" overflow="visible"><path d="M113 100 A13 13 0 0 0 87 100 A26 26 0 0 0 139 100 A39 39 0 0 0 61 100 A52 52 0 0 0 165 100"/><path d="M165 61 V152"/></svg>
+      <svg x="180" y="0" width="404" height="160" viewBox="-6 4 404 160" overflow="visible"><circle cx="40" cy="70" r="30"/><path d="M70 40 V100"/><circle cx="125" cy="70" r="30"/><path d="M155 40 V118 A30 30 0 0 1 125 148 A18 18 0 0 1 107 130 A9 9 0 0 1 116 121"/><circle cx="210" cy="70" r="30"/><path d="M240 40 V100"/><path d="M276 16 V84 A16 16 0 0 0 292 100 H298"/><path d="M262 42 H296"/><path d="M359 49 C352 37 322 37 320 54 C318 70 361 66 361 84 C361 103 328 106 317 92"/><circle cx="386" cy="98" r="9" fill="#34c797" stroke="none"/></svg>
+    </g>
+    </g>
     <circle class="live-ring" cx="842" cy="65.5" r="5" fill="none" stroke="#34c797" stroke-width="1.5"/>
     <circle cx="842" cy="65.5" r="5" fill="#34c797"/>
     <text class="mono" x="1216" y="70" font-size="12" letter-spacing="0.08em" fill="#b59f79" text-anchor="end">CREATIVE &amp; MOTION DIGITAL AGENCY · INDONESIA</text>
     <line x1="64" y1="168" x2="1216" y2="168" stroke="#2c3d35" stroke-width="1.5"/>
 
     <g class="track">
-      <text class="sans marquee" x="0" y="300">Let’s talk <tspan class="star">✦</tspan> Let’s talk <tspan class="star">✦</tspan> Let’s talk <tspan class="star">✦</tspan> Let’s talk <tspan class="star">✦</tspan> Let’s talk <tspan class="star">✦</tspan> Let’s talk <tspan class="star">✦</tspan> </text>
+      <text class="sans marquee" x="0" y="300">Let’s talk <tspan fill="none">✦</tspan> Let’s talk <tspan fill="none">✦</tspan> Let’s talk <tspan fill="none">✦</tspan> Let’s talk <tspan fill="none">✦</tspan> Let’s talk <tspan fill="none">✦</tspan> Let’s talk <tspan fill="none">✦</tspan> Let’s talk <tspan fill="none">✦</tspan> </text>
+      <g transform="translate(455.50 262) scale(.5)"><g class="spin"><g stroke="#ff9ec4" stroke-width="14" stroke-linecap="round"><line x1="0" y1="-40" x2="0" y2="40"/><line x1="-40" y1="0" x2="40" y2="0"/><line x1="-28.3" y1="-28.3" x2="28.3" y2="28.3"/><line x1="28.3" y1="-28.3" x2="-28.3" y2="28.3"/></g></g></g>
+      <g transform="translate(972.73 262) scale(.5)"><g class="spin"><g stroke="#ff9ec4" stroke-width="14" stroke-linecap="round"><line x1="0" y1="-40" x2="0" y2="40"/><line x1="-40" y1="0" x2="40" y2="0"/><line x1="-28.3" y1="-28.3" x2="28.3" y2="28.3"/><line x1="28.3" y1="-28.3" x2="-28.3" y2="28.3"/></g></g></g>
+      <g transform="translate(1489.95 262) scale(.5)"><g class="spin"><g stroke="#ff9ec4" stroke-width="14" stroke-linecap="round"><line x1="0" y1="-40" x2="0" y2="40"/><line x1="-40" y1="0" x2="40" y2="0"/><line x1="-28.3" y1="-28.3" x2="28.3" y2="28.3"/><line x1="28.3" y1="-28.3" x2="-28.3" y2="28.3"/></g></g></g>
+      <g transform="translate(2007.16 262) scale(.5)"><g class="spin"><g stroke="#ff9ec4" stroke-width="14" stroke-linecap="round"><line x1="0" y1="-40" x2="0" y2="40"/><line x1="-40" y1="0" x2="40" y2="0"/><line x1="-28.3" y1="-28.3" x2="28.3" y2="28.3"/><line x1="28.3" y1="-28.3" x2="-28.3" y2="28.3"/></g></g></g>
+      <g transform="translate(2524.39 262) scale(.5)"><g class="spin"><g stroke="#ff9ec4" stroke-width="14" stroke-linecap="round"><line x1="0" y1="-40" x2="0" y2="40"/><line x1="-40" y1="0" x2="40" y2="0"/><line x1="-28.3" y1="-28.3" x2="28.3" y2="28.3"/><line x1="28.3" y1="-28.3" x2="-28.3" y2="28.3"/></g></g></g>
+      <g transform="translate(3041.61 262) scale(.5)"><g class="spin"><g stroke="#ff9ec4" stroke-width="14" stroke-linecap="round"><line x1="0" y1="-40" x2="0" y2="40"/><line x1="-40" y1="0" x2="40" y2="0"/><line x1="-28.3" y1="-28.3" x2="28.3" y2="28.3"/><line x1="28.3" y1="-28.3" x2="-28.3" y2="28.3"/></g></g></g>
+      <g transform="translate(3558.83 262) scale(.5)"><g class="spin"><g stroke="#ff9ec4" stroke-width="14" stroke-linecap="round"><line x1="0" y1="-40" x2="0" y2="40"/><line x1="-40" y1="0" x2="40" y2="0"/><line x1="-28.3" y1="-28.3" x2="28.3" y2="28.3"/><line x1="28.3" y1="-28.3" x2="-28.3" y2="28.3"/></g></g></g>
     </g>
   </g>
 
-  <!-- outro button: projects go through Agats -->
+  <!-- outro button in Agats green: projects go through Agats -->
   <g transform="translate(1110 262)">
-    <circle r="88" fill="#00684a" stroke="#34c797" stroke-width="1.5"/>
+    <circle class="cta-ring" r="88" fill="none" stroke="#34c797" stroke-width="2"/>
+    <circle r="88" fill="#0f7a55"/>
     <text class="sans" text-anchor="middle" font-size="24" font-weight="700" fill="#faf5ec"><tspan x="0" y="-14">Start a</tspan><tspan x="0" y="14">project ↗</tspan></text>
     <text class="mono" x="0" y="44" text-anchor="middle" font-size="12" letter-spacing="0.1em" fill="#ff9ec4">WITH AGATS</text>
   </g>

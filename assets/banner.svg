@@ -13,9 +13,11 @@
     .sel { fill: none; stroke: #ff9ec4; stroke-width: 1.5; }
     .handle { fill: #131d19; stroke: #ff9ec4; stroke-width: 1.5; }
     @media (prefers-reduced-motion: no-preference) {
-      .mark { animation: draw 1.4s .6s cubic-bezier(.7,0,.2,1) both; }
+      .mark { animation: draw 1.2s .9s cubic-bezier(.7,0,.2,1) both; }
       .build { animation: fade .8s .2s ease-out both; }
     }
+    @media (prefers-reduced-motion: no-preference) { .rise { animation: rise .8s cubic-bezier(.2,.7,.2,1) both; } }
+    @keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
     @keyframes draw { from { stroke-dashoffset: 320; } to { stroke-dashoffset: 0; } }
     .live-ring { transform-box: fill-box; transform-origin: center; }
     @media (prefers-reduced-motion: no-preference) { .live-ring { animation: live-pulse 2.6s ease-out infinite; } }
@@ -52,12 +54,13 @@
 
   <!-- claim + portfolio card, right column (top/bottom match the name frame) -->
   <g transform="translate(712 0)">
-    <text class="mono mute" x="0" y="176">// INFORMATION SYSTEMS STUDENT</text>
-    <text class="sans claim" x="0" y="232">Designing human</text>
-    <text class="sans claim" x="0" y="282">experiences in code</text>
+    <text class="mono mute rise" style="animation-delay:.35s" x="0" y="176">// INFORMATION SYSTEMS STUDENT</text>
+    <text class="sans claim rise" style="animation-delay:.5s" x="0" y="232">Designing human</text>
+    <text class="sans claim rise" style="animation-delay:.65s" x="0" y="282">experiences in code</text>
     <path class="mark" d="M2 300 C 70 292 120 308 180 308 S 265 294 344 300"/>
 
     <!-- portfolio as a browser window, same card style as the activity card below -->
+    <g class="rise" style="animation-delay:1s">
     <rect x="0" y="324" width="512" height="132" rx="18" fill="#192620" stroke="#2c3d35" stroke-width="1.5"/>
     <circle cx="26" cy="352" r="5" fill="#ff9ec4"/>
     <circle cx="44" cy="352" r="5" fill="#b59f79"/>
@@ -78,6 +81,7 @@
       <text class="sans" x="24" y="32" font-size="18" font-weight="800" letter-spacing="-0.01em" fill="#131d19">Visit portfolio</text>
       <circle cx="176" cy="26" r="17" fill="#131d19"/>
       <path d="M170.5 31.5 L181.5 20.5 M173 20.5 H181.5 V29" fill="none" stroke="#ff9ec4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
     </g>
   </g>
 </svg>

@@ -454,6 +454,8 @@ async function main() {
       }
     }
 
+    // Columns fade in left to right; the group's opacity stacks with the cells' own animations.
+    cellsSvg += `<g class="col-in" style="animation-delay:${(0.9 + colIdx * 0.025).toFixed(3)}s">`;
     week.forEach((day, rowIdx) => {
       if (!day) return;
       const cx = (xStart + colIdx * pitchX).toFixed(1);
@@ -475,6 +477,7 @@ async function main() {
       }
       cellsSvg += `<rect${cls} x="${cx}" y="${cy}" width="${cell}" height="${cell}" rx="3.5" fill="${style.fill}" stroke="${style.stroke}" stroke-width="1"${extraStyle}/>`;
     });
+    cellsSvg += `</g>`;
   });
 
   // Heatmap legend on right edge (aligned flush to x=1192, y=385)
@@ -502,7 +505,14 @@ async function main() {
     `.c-eat{animation:cell-eat ${DURATION}s linear infinite}` +
     `.c-hi,.c-peak{animation:cell-breathe 3.6s ease-in-out infinite}` +
     `.live-ring{animation:live-pulse 2.6s ease-out infinite}` +
+    `.rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}` +
+    `.grow{animation:grow 1.1s .9s cubic-bezier(.2,.7,.2,1) both}` +
+    `.col-in{animation:col-in .5s ease-out both}` +
     `}` +
+    `.grow{transform-origin:784px 0}` +
+    `@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}` +
+    `@keyframes grow{from{transform:scaleX(0)}to{transform:none}}` +
+    `@keyframes col-in{from{opacity:0}to{opacity:1}}` +
     `@media (prefers-reduced-motion: reduce){.arcade-layer,.live-ring{display:none}}` +
     `${pacKeyframes}` +
     `${ghostKeyframes}` +
@@ -528,29 +538,37 @@ async function main() {
     `<path d="M284 176 Q 340 184 396 175 T 508 176" fill="none" stroke="#ff9ec4" stroke-width="4" stroke-linecap="round"/>` +
     `<line x1="64.0" y1="198" x2="1216.0" y2="198" stroke="#2c3d35" stroke-width="1.5"/>` +
     // Stat Card 1
+    `<g class="rise" style="animation-delay:.2s">` +
     `<rect x="64" y="218" width="216" height="124" rx="18" fill="#192620" stroke="#2c3d35" stroke-width="1.5"/>` +
     `<text x="88" y="246" font-family='"JetBrains Mono", ui-monospace, Menlo, monospace' font-size="11" letter-spacing="0.08em" fill="#b59f79">CONTRIBUTIONS · 1Y</text>` +
     `<text x="88" y="296" font-family='"Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif' font-weight="800" font-size="44" letter-spacing="-0.03em" fill="#faf5ec">${raw.totalContributions}</text>` +
     `<circle cx="92.5" cy="319.5" r="4" fill="#34c797"/>` +
     `<text x="104" y="324" font-family='"JetBrains Mono", ui-monospace, Menlo, monospace' font-size="12" fill="#b8c0b8">${activeDays} active days</text>` +
+    `</g>` +
     // Stat Card 2
+    `<g class="rise" style="animation-delay:.32s">` +
     `<rect x="296" y="218" width="216" height="124" rx="18" fill="#192620" stroke="#2c3d35" stroke-width="1.5"/>` +
     `<text x="320" y="246" font-family='"JetBrains Mono", ui-monospace, Menlo, monospace' font-size="11" letter-spacing="0.08em" fill="#b59f79">${streakLabel}</text>` +
     `<text x="320" y="296" font-family='"Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif' font-weight="800" font-size="44" letter-spacing="-0.03em" fill="#faf5ec">${esc(streakBig)}</text>` +
     `<circle cx="324.5" cy="319.5" r="4" fill="#ff9ec4"/>` +
     `<text x="336" y="324" font-family='"JetBrains Mono", ui-monospace, Menlo, monospace' font-size="12" fill="#b8c0b8">${esc(streakSub)}</text>` +
+    `</g>` +
     // Stat Card 3
+    `<g class="rise" style="animation-delay:.44s">` +
     `<rect x="528" y="218" width="216" height="124" rx="18" fill="#192620" stroke="#2c3d35" stroke-width="1.5"/>` +
     `<text x="552" y="246" font-family='"JetBrains Mono", ui-monospace, Menlo, monospace' font-size="11" letter-spacing="0.08em" fill="#b59f79">PUBLIC REPOS</text>` +
     `<text x="552" y="296" font-family='"Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif' font-weight="800" font-size="44" letter-spacing="-0.03em" fill="#faf5ec">${raw.publicRepos}</text>` +
     `<circle cx="556.5" cy="319.5" r="4" fill="#b59f79"/>` +
     `<text x="568" y="324" font-family='"JetBrains Mono", ui-monospace, Menlo, monospace' font-size="12" fill="#b8c0b8">${esc(reposSub)}</text>` +
+    `</g>` +
     // Top Languages Card
+    `<g class="rise" style="animation-delay:.56s">` +
     `<rect x="760" y="218" width="456" height="124" rx="18" fill="#192620" stroke="#2c3d35" stroke-width="1.5"/>` +
     `<text x="784" y="246" font-family='"JetBrains Mono", ui-monospace, Menlo, monospace' font-size="11" letter-spacing="0.08em" fill="#b59f79">TOP LANGUAGES</text>` +
     `<text x="1192" y="246" font-family='"JetBrains Mono", ui-monospace, Menlo, monospace' font-size="11" letter-spacing="0.08em" fill="#7d8c83" text-anchor="end">BY CODEBASE</text>` +
-    `<g clip-path="url(#langbar)">${langBarRects}</g>` +
+    `<g clip-path="url(#langbar)"><g class="grow">${langBarRects}</g></g>` +
     `${langLegend}` +
+    `</g>` +
     // Heatmap Card
     `<rect x="64" y="358" width="1152" height="208" rx="18" fill="#192620" stroke="#2c3d35" stroke-width="1.5"/>` +
     `<text x="88" y="385" font-family='"JetBrains Mono", ui-monospace, Menlo, monospace' font-size="11" letter-spacing="0.08em" fill="#b59f79">CONTRIBUTION GRAPH · LAST 52 WEEKS</text>` +
