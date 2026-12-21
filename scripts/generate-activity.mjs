@@ -273,11 +273,13 @@ function computeTopLanguages(langTotals) {
     floored[order[i % order.length].idx] += 1;
   }
 
-  return raw.map((item, idx) => ({
-    name: item.name,
-    pct: floored[idx],
-    color: PALETTE_LANGS[idx % PALETTE_LANGS.length],
-  }));
+  return raw
+    .map((item, idx) => ({
+      name: item.name,
+      pct: floored[idx],
+      color: PALETTE_LANGS[idx % PALETTE_LANGS.length],
+    }))
+    .filter((lang) => lang.pct > 0);
 }
 
 function formatUpdatedDate(days) {
